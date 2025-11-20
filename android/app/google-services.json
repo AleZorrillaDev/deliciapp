@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550186241516",
+    "project_id": "dam-delicia-70845",
+    "storage_bucket": "dam-delicia-70845.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550186241516:android:09f2e78c292bf788fb04c9",
+        "android_client_info": {
+          "package_name": "com.example.deliciapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT8m8eBeu99POC3A47ASaCvZqJgxppci8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
